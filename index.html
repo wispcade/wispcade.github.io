@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wispcade: ücretsiz tarayıcı oyunları</title>
+<meta name="description" content="Üyelik ve indirme olmadan oynanan ücretsiz tarayıcı oyunları.">
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-ic">
+    <a class="logo" href="index.html">Wispcade</a>
+    <input id="ara" class="ara" type="search" placeholder="Oyun ara" aria-label="Oyun ara" autocomplete="off">
+  </div>
+</header>
+<main class="kap">
+  <h1 class="gizli">Ücretsiz tarayıcı oyunları</h1>
+  <nav id="kategoriler" class="kategoriler" aria-label="Kategoriler"></nav>
+  <section id="son-bolum" hidden>
+    <h2>Son oynadıkların</h2>
+    <div id="son" class="serit"></div>
+  </section>
+  <section>
+    <h2 id="baslik">Tüm oyunlar</h2>
+    <div id="liste" class="izgara"></div>
+    <p id="bos" class="bos" hidden></p>
+  </section>
+</main>
+<footer class="alt">Üyelik yok, indirme yok. Skorların yalnızca bu cihazda saklanır.</footer>
+<script src="js/katalog.js"></script>
+<script src="js/ortak.js"></script>
+<script src="js/ana.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wispcade</title>
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-ic">
+    <a class="logo" href="index.html">Wispcade</a>
+    <a class="geri" href="index.html">Tüm oyunlar</a>
+  </div>
+</header>
+<main class="kap">
+  <section id="oyun-kutu" class="oyun-kutu">
+    <div class="oyun-ust">
+      <h1 id="ad"></h1>
+      <div id="skorlar" class="skorlar">
+        <span><span id="puan-ad"></span> <b id="puan">0</b></span>
+        <span>En iyi <b id="rekor">-</b></span>
+      </div>
+      <div class="dugmeler">
+        <button id="yeniden" class="dugme" type="button">Yeniden başlat</button>
+        <button id="tam" class="dugme" type="button">Tam ekran</button>
+      </div>
+    </div>
+    <div class="sahne-dis">
+      <div id="sahne" class="sahne"></div>
+      <div id="perde" class="perde" hidden>
+        <p id="perde-yazi" role="status"></p>
+        <button id="perde-dugme" class="dugme ana" type="button"></button>
+      </div>
+    </div>
+  </section>
+  <section class="nasil">
+    <h2>Nasıl oynanır?</h2>
+    <p id="nasil"></p>
+  </section>
+  <section>
+    <h2>Diğer oyunlar</h2>
+    <div id="diger" class="serit"></div>
+  </section>
+</main>
+<footer class="alt">Üyelik yok, indirme yok. Skorların yalnızca bu cihazda saklanır.</footer>
+<script src="js/katalog.js"></script>
+<script src="js/ortak.js"></script>
+<script src="js/oynatici.js"></script>
+</body>
+</html>
