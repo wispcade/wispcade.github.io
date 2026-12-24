@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Son Fener</title>
+<link rel="icon" href="../../img/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<h1 class="gizli">Son Fener</h1>
+<div id="oyun" class="oyun">
+<section id="panel" class="panel" hidden></section>
+<div id="sahne" class="sahne"><canvas id="tuval" role="img" aria-label="Savaş sahnesi"></canvas><div id="bildirim" class="bildirim" role="status" hidden></div></div>
+<footer class="cubuk">
+  <div class="durum">
+    <b id="sv"></b>
+    <div class="olcek can" title="Can"><i id="can-dolu"></i><span id="can-yazi"></span></div>
+    <div class="olcek xp" title="Deneyim"><i id="xp-dolu"></i><span id="xp-yazi"></span></div>
+    <span id="bolum" class="bolum"></span>
+  </div>
+  <nav id="sekmeler" class="sekmeler" aria-label="Sekmeler"></nav>
+</footer>
+</div>
+<div id="ustte-not" class="ustte-not" hidden>
+  <p>Oyun, hep üstte duran pencerede sürüyor. Bu pencereyi küçültebilirsin ama kapatma, yoksa oyun da kapanır.</p>
+  <button id="geri-al" class="dugme ana" type="button">Oyunu buraya al</button>
+</div>
+<script src="veri.js"></script>
+<script src="savas.js"></script>
+<script src="cizim.js"></script>
+<script src="ses.js"></script>
+<script src="arayuz.js"></script>
+</body>
+</html>
